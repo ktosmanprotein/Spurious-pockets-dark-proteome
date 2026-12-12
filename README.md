@@ -8,8 +8,7 @@ read from `numbers_p2.json`. Nothing is transcribed by hand, so a disagreement
 between the text and the data surfaces as a failed assertion rather than as a
 silent error.
 
-Data: https://doi.org/10.5281/zenodo.23167570. Preprint: https://doi.org/10.5281/zenodo.23167882. Companion methods paper:https://github.com/ktosmanprotein/structural-novelty-bias
-
+Data: https://doi.org/10.5281/zenodo.23167570. Preprint: https://doi.org/10.5281/zenodo.23167882. Companion methods paper: https://github.com/ktosmanprotein/structural-novelty-bias
 ## Reproducing
 
 ```
